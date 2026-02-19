@@ -1,0 +1,17 @@
+{
+  "name": "filecretor-withgitoption",
+  "version": "1.0.0",
+  "description": "A flexible project generator tool",
+  "main": "src/index.js",
+  "bin": {
+    "generate": "./bin/generate.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["generator", "scaffolding", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
